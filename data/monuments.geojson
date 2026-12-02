@@ -48,7 +48,7 @@
                 "itemAltLabel": "İçəri Şəhər, İçəri şəhər",
                 "itemDescription": "Bakı şəhərinin tarixi hissəsi",
                 "itemLabel": "İçərişəhər",
-                "lastModified": "2026-11-21T08:31:07Z",
+                "lastModified": "2026-11-27T05:12:10Z",
                 "parent": "http://www.wikidata.org/entity/Q2028793",
                 "parentLabel": "Səbail rayonu"
             }
@@ -116,7 +116,7 @@
             "properties": {
                 "azLink": "https://az.wikipedia.org/wiki/%C5%9Eirvan%C5%9Fahlar_saray%C4%B1",
                 "commonsCategory": "Palace of the Shirvanshahs",
-                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Palace%20of%20Shirvanshahs%20common.JPG",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Azerbaigian-baku3.jpg",
                 "inventory": [
                     "3"
                 ],
@@ -191,15 +191,15 @@
                 "azLink": "https://az.wikipedia.org/wiki/%C5%9Eah_m%C9%99scidi",
                 "commonsCategory": "Shirvanshahs Palace Mosque",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Shirvanshahs_Palace_Mosque",
-                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%C5%9Eah%20m%C9%99scidi%20interyer.jpg",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%C5%9Eah%20m%C9%99scidi%202016.jpg",
                 "inventory": [
                     "3.3"
                 ],
                 "item": "http://www.wikidata.org/entity/Q1521003",
                 "itemAltLabel": "Şah məscidi",
-                "itemDescription": "mosque",
+                "itemDescription": "mosque in Baku, Azerbaijan",
                 "itemLabel": "Saray məscidi",
-                "lastModified": "2026-09-22T10:02:53Z",
+                "lastModified": "2026-11-27T14:00:54Z",
                 "parent": "http://www.wikidata.org/entity/Q2028793",
                 "parentLabel": "Səbail rayonu"
             }
@@ -460,14 +460,14 @@
                 "azLink": "https://az.wikipedia.org/wiki/Bay%C4%B1l_qalas%C4%B1",
                 "commonsCategory": "Sabayil Fortress",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Sabayil_Fortress",
-                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sabayil%20Fortress.jpg",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sabayil%20Castle%2C%20November%202026%20%2882754%29.jpg",
                 "inventory": [
                     "4.5"
                 ],
                 "item": "http://www.wikidata.org/entity/Q4403409",
                 "itemDescription": "Xəzər dənizində suyun altında qalmış XV əsrə aid qala və yaxud qəsr",
                 "itemLabel": "Bayıl qalası",
-                "lastModified": "2026-07-01T18:21:07Z",
+                "lastModified": "2026-11-25T15:15:36Z",
                 "parent": "http://www.wikidata.org/entity/Q9248",
                 "parentLabel": "Bakı"
             }
@@ -500,14 +500,14 @@
                 "azLink": "https://az.wikipedia.org/wiki/%C3%87%C4%B1raqqala",
                 "commonsCategory": "Chirag Gala",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Chirag_Gala",
-                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%C3%87%C4%B1raqqala%20%2821%29.jpg",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%C3%87%C4%B1raqqala.jpg",
                 "inventory": [
                     "4.7"
                 ],
                 "item": "http://www.wikidata.org/entity/Q4516154",
                 "itemDescription": "ruined ancient fortress overlooking the Caspian coastal plains north of Baku in Azerbaijan",
                 "itemLabel": "Çıraqqala",
-                "lastModified": "2026-10-02T05:46:42Z",
+                "lastModified": "2026-12-02T09:28:28Z",
                 "parent": "http://www.wikidata.org/entity/Q387994",
                 "parentLabel": "Şabran rayonu"
             }
@@ -637,7 +637,7 @@
                 "itemAltLabel": "Kətiş",
                 "itemDescription": "Quba rayonunda kənd",
                 "itemLabel": "Xınalıq",
-                "lastModified": "2026-11-17T17:10:18Z",
+                "lastModified": "2026-11-30T08:02:54Z",
                 "parent": "http://www.wikidata.org/entity/Q457499",
                 "parentLabel": "Quba rayonu"
             }
@@ -718,8 +718,8 @@
                 "itemDescription": "bridge between Azerbaijan and Iran, Azerbaijani and Iranian national heritage site",
                 "itemLabel": "Onbiraşırımlı Xudafərin körpüsü",
                 "lastModified": "2026-07-25T15:10:12Z",
-                "parent": "http://www.wikidata.org/entity/Q5679657",
-                "parentLabel": "Keyvan Rural District"
+                "parent": "http://www.wikidata.org/entity/Q457491",
+                "parentLabel": "Cəbrayıl rayonu"
             }
         },
         {
@@ -744,8 +744,8 @@
                 "itemDescription": "bridge between Azerbaijan and Iran, Azerbaijani and Iranian national heritage site",
                 "itemLabel": "Onbeşaşırımlı Xudafərin körpüsü",
                 "lastModified": "2026-07-25T15:09:55Z",
-                "parent": "http://www.wikidata.org/entity/Q5679657",
-                "parentLabel": "Keyvan Rural District"
+                "parent": "http://www.wikidata.org/entity/Q457491",
+                "parentLabel": "Cəbrayıl rayonu"
             }
         },
         {
@@ -777,7 +777,7 @@
                 "azLink": "https://az.wikipedia.org/wiki/Yusif_ibn_K%C3%BCseyir_t%C3%BCrb%C9%99si",
                 "commonsCategory": "Yusif ibn Kuseyir Mausoleum",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Yusif_ibn_Kuseyir_Mausoleum",
-                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nakhichevan%20Mausoleum.jpg",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Yusif%20ibn%20Kuseyir%20t%C3%BCrb%C9%99si.jpg",
                 "inventory": [
                     "15"
                 ],
@@ -785,7 +785,7 @@
                 "itemAltLabel": "Yusif ibn Küseyr türbəsi",
                 "itemDescription": "Memarlıq abidəsi",
                 "itemLabel": "Yusif Küseyir oğlu türbəsi",
-                "lastModified": "2026-09-06T01:31:38Z",
+                "lastModified": "2026-11-25T07:16:24Z",
                 "parent": "http://www.wikidata.org/entity/Q230104",
                 "parentLabel": "Naxçıvan"
             }
@@ -812,7 +812,7 @@
                 "itemAltLabel": "Mömünə Xatun türbəsi",
                 "itemDescription": "Naxçıvanda türbə",
                 "itemLabel": "Möminə Xatun türbəsi",
-                "lastModified": "2026-09-08T00:46:09Z",
+                "lastModified": "2026-11-30T19:28:43Z",
                 "parent": "http://www.wikidata.org/entity/Q230104",
                 "parentLabel": "Naxçıvan"
             }
@@ -898,7 +898,7 @@
                 "azLink": "https://az.wikipedia.org/wiki/%C5%9E%C9%99ki_xan_saray%C4%B1",
                 "commonsCategory": "Khan's Palace of Şəki",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Khan%27s_Palace_of_%C5%9E%C9%99ki",
-                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Shaki%20KhanPalace%20004%203718.jpg",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Palace%20of%20Shaki%20Khans%20%28%C5%9E%C9%99ki%20xan%20saray%C4%B1%29.jpg",
                 "inventory": [
                     "20"
                 ],
@@ -906,7 +906,7 @@
                 "itemAltLabel": "Şəki Xan sarayı, Şəki xanlarının sarayı",
                 "itemDescription": "Şəkidə yerləşən saray",
                 "itemLabel": "Şəki xan sarayı",
-                "lastModified": "2026-08-17T02:04:37Z",
+                "lastModified": "2026-11-24T15:06:49Z",
                 "parent": "http://www.wikidata.org/entity/Q234783",
                 "parentLabel": "Şəki"
             }
@@ -12072,19 +12072,6 @@
             "type": "Feature",
             "geometry": null,
             "properties": {
-                "addressLabel": "Cingildağın şimal ətəyi və Yazılıtəpədə, 4 nömrəli daş",
-                "inventory": [
-                    "26—839"
-                ],
-                "item": "http://www.wikidata.org/entity/Q140654168",
-                "itemLabel": "Qayaüstü təsvirlər (2 maral, keçi), qaya yalağı",
-                "lastModified": "2026-07-26T00:15:52Z"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": null,
-            "properties": {
                 "addressLabel": "Cingildağın şimal ətəyi və Yazılıtəpədə, 5 nömrəli daş",
                 "inventory": [
                     "26—840"
@@ -12105,19 +12092,6 @@
                 "item": "http://www.wikidata.org/entity/Q140654171",
                 "itemLabel": "Heyvan bağlamaq üçün dəlmə",
                 "lastModified": "2026-07-26T00:15:54Z"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": null,
-            "properties": {
-                "addressLabel": "Cingildağın şimal ətəyi və Yazılıtəpədə, 7 nömrəli daş",
-                "inventory": [
-                    "26—842"
-                ],
-                "item": "http://www.wikidata.org/entity/Q140654172",
-                "itemLabel": "Qayaüstü təsvirlər (9 ədəd)",
-                "lastModified": "2026-07-26T00:15:55Z"
             }
         },
         {
@@ -15267,7 +15241,7 @@
                 "azLink": "https://az.wikipedia.org/wiki/G%C9%99miqaya_petroqlifl%C9%99ri",
                 "commonsCategory": "Gamigaya Petroglyphs",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Gamigaya_Petroglyphs",
-                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/G%C9%99miqaya%20r%C9%99sml%C9%99ri%20%289%29.jpg",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/G%C9%99miqaya%20r%C9%99sml%C9%99ri%20%282%29.jpg",
                 "inventory": [
                     "38",
                     "1945"
@@ -15605,7 +15579,7 @@
                 "itemAltLabel": "Qəbələ (antik şəhər), Qəbələ şəhər xarabalıqları, Qədim Qəbələ",
                 "itemDescription": "Qafqaz Albaniyasının ilk paytaxtı",
                 "itemLabel": "Kabalaka",
-                "lastModified": "2026-09-22T10:04:12Z",
+                "lastModified": "2026-11-29T22:39:28Z",
                 "parent": "http://www.wikidata.org/entity/Q593872",
                 "parentLabel": "Qəbələ rayonu"
             }
@@ -16391,7 +16365,7 @@
                 "itemAltLabel": "Cümə məscidi (Bakı), Cümə məscidi (İçərişəhər)",
                 "itemDescription": "Azərbaycanın Bakı şəhərində yerləşən məscid və tarix memarlıq abidəsi.",
                 "itemLabel": "Cümə məscidi (Köhnə Bakı)",
-                "lastModified": "2026-11-06T22:56:34Z",
+                "lastModified": "2026-11-28T10:18:12Z",
                 "parent": "http://www.wikidata.org/entity/Q2028793",
                 "parentLabel": "Səbail rayonu"
             }
@@ -16552,7 +16526,7 @@
                 ]
             },
             "properties": {
-                "addressLabel": "8-ci Kiçik Qala döngəsi, 10, İçərişəhər, Səbail",
+                "addressLabel": "8-ci Kiçik Qala döngəsi, 10",
                 "azLink": "https://az.wikipedia.org/wiki/Hac%C4%B1_Heyb%C9%99t_m%C9%99scidi_(%C4%B0%C3%A7%C9%99ri%C5%9F%C9%99h%C9%99r)",
                 "commonsCategory": "Hajji Heybat mosque",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Hajji_Heybat_mosque",
@@ -17490,7 +17464,7 @@
                 "itemAltLabel": "Tiflis vağzalı",
                 "itemDescription": "Bakı şəhərində sərnişin qatarlarını qəbul edən dalan tipli dəmiryolu stansiyası",
                 "itemLabel": "Bakı Dəmiryolu vağzalı",
-                "lastModified": "2026-11-19T09:38:25Z",
+                "lastModified": "2026-11-26T08:59:54Z",
                 "parent": "http://www.wikidata.org/entity/Q4313899",
                 "parentLabel": "Nəsimi rayonu"
             }
@@ -17505,7 +17479,7 @@
                 ]
             },
             "properties": {
-                "addressLabel": "20 Bul-Bul Prospekti, Sabuncu Rayonu, Baku 370000",
+                "addressLabel": "Bülbül prospekti, 20",
                 "azLink": "https://az.wikipedia.org/wiki/Nizami_(kinoteatr)",
                 "commonsCategory": "Nizami Cinema",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Nizami_Cinema",
@@ -18344,7 +18318,7 @@
                 ]
             },
             "properties": {
-                "addressLabel": "29 Khagani Street, Baku 1000",
+                "addressLabel": "Bakı şəhəri, Xaqani küçəsi, 57",
                 "azLink": "https://az.wikipedia.org/wiki/Az%C9%99rbaycan_Milli_Kitabxanas%C4%B1",
                 "commonsCategory": "National Library of Azerbaijan",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:National_Library_of_Azerbaijan",
@@ -18356,7 +18330,7 @@
                 "itemAltLabel": "M.F.Axundov adına Azərbaycan Milli Kitabxanası, Mirzə Fətəli Axundov adına Azərbaycan Milli Kitabxanası, Azərbaycan Dövlət Kitabxanasının binası",
                 "itemDescription": "Bakıda milli kitabxana",
                 "itemLabel": "Azərbaycan Milli Kitabxanası",
-                "lastModified": "2026-11-01T23:21:45Z",
+                "lastModified": "2026-11-25T16:35:22Z",
                 "parent": "http://www.wikidata.org/entity/Q2028793",
                 "parentLabel": "Səbail rayonu"
             }
@@ -18422,7 +18396,7 @@
                 ]
             },
             "properties": {
-                "addressLabel": "Bakı",
+                "addressLabel": "Azərbaycan prospekti, 8",
                 "azLink": "https://az.wikipedia.org/wiki/Az%C9%99rbaycan_D%C3%B6vl%C9%99t_Akademik_Musiqili_Teatr%C4%B1",
                 "commonsCategory": "Azerbaijan State Theatre of Musical Comedy",
                 "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Azerbaijan%20State%20Theatre%20of%20Musical%20Comedy%20building%20fa%C3%A7ade%20Neft%C3%A7il%C9%99r%20avenue.jpg",
@@ -18660,10 +18634,10 @@
                     "169"
                 ],
                 "item": "http://www.wikidata.org/entity/Q12842315",
-                "itemAltLabel": "Murtuza Muxtar Məscidi, Murtuza Muxtarov məscidi, Minarəli məscid",
+                "itemAltLabel": "Muxtarov məscidi, Minarəli məscid",
                 "itemDescription": "Əmircanda məscid",
-                "itemLabel": "Murtuza Muxtar məscidi",
-                "lastModified": "2026-11-19T15:59:20Z",
+                "itemLabel": "Murtuza Muxtarov məscidi",
+                "lastModified": "2026-11-25T06:40:28Z",
                 "parent": "http://www.wikidata.org/entity/Q4446443",
                 "parentLabel": "Suraxanı rayonu"
             }
@@ -18764,7 +18738,7 @@
                 "item": "http://www.wikidata.org/entity/Q2096562",
                 "itemDescription": "mosque in Baku, Azerbaijan",
                 "itemLabel": "Təzəpir məscidi",
-                "lastModified": "2026-11-22T15:38:53Z",
+                "lastModified": "2026-11-29T09:51:54Z",
                 "parent": "http://www.wikidata.org/entity/Q4539151",
                 "parentLabel": "Yasamal rayonu"
             }
@@ -19612,7 +19586,7 @@
                 "item": "http://www.wikidata.org/entity/Q31299273",
                 "itemDescription": "mausoleum in Agsu, Azerbaijan",
                 "itemLabel": "Şeyx Dursun türbəsi",
-                "lastModified": "2026-09-22T10:04:07Z",
+                "lastModified": "2026-11-29T11:08:50Z",
                 "parent": "http://www.wikidata.org/entity/Q330800",
                 "parentLabel": "Ağsu rayonu"
             }
@@ -19660,7 +19634,7 @@
                 "item": "http://www.wikidata.org/entity/Q55698960",
                 "itemDescription": "mosque in Balakən, Azerbaijan",
                 "itemLabel": "Cümə məscidi (Balakən)",
-                "lastModified": "2026-09-06T01:34:26Z",
+                "lastModified": "2026-11-30T19:05:50Z",
                 "parent": "http://www.wikidata.org/entity/Q330850",
                 "parentLabel": "Balakən rayonu"
             }
@@ -20764,7 +20738,7 @@
                 "azLink": "https://az.wikipedia.org/wiki/Lex_qalas%C4%B1",
                 "commonsCategory": "Handaberd",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Handaberd",
-                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Handaberd%20fortress2.jpg",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Handaberd%20Fortress.jpg",
                 "inventory": [
                     "267"
                 ],
@@ -21033,7 +21007,7 @@
                 "azLink": "https://az.wikipedia.org/wiki/H%C9%99zr%C9%99_t%C3%BCrb%C9%99l%C9%99r_kompleksi",
                 "commonsCategory": "Hazra Mausoleums Complex",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Hazra_Mausoleums_Complex",
-                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hazra%20SheikhMansurTomb%20004%203336.jpg",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hazra%20SheikhBadraddinTomb%20004%203279.jpg",
                 "inventory": [
                     "291",
                     "292",
@@ -21044,7 +21018,7 @@
                 "itemAltLabel": "Şeyx Bani türbəsi, Şeyx Bədrəddin türbəsi, Şeyx Məhəmməd türbəsi, Şeyx Mansur türbəsi",
                 "itemDescription": "Qəbələdə türbələr",
                 "itemLabel": "Həzrə türbələr kompleksi",
-                "lastModified": "2026-11-15T11:29:52Z",
+                "lastModified": "2026-11-24T11:00:42Z",
                 "parent": "http://www.wikidata.org/entity/Q593872",
                 "parentLabel": "Qəbələ rayonu"
             }
@@ -21258,7 +21232,7 @@
                 "item": "http://www.wikidata.org/entity/Q6794055",
                 "itemDescription": "16th century site in Qusar Region, Azerbaijan",
                 "itemLabel": "Şeyx Cüneyd türbəsi",
-                "lastModified": "2026-01-28T12:44:37Z",
+                "lastModified": "2026-11-29T23:02:20Z",
                 "parent": "http://www.wikidata.org/entity/Q386506",
                 "parentLabel": "Qusar rayonu"
             }
@@ -21570,7 +21544,7 @@
                 "itemAltLabel": "Juma Mosque, Shamakhi, Shamakhi Juma Mosque",
                 "itemDescription": "Şamaxıda məscid",
                 "itemLabel": "Şamaxı cümə məscidi",
-                "lastModified": "2026-09-22T10:03:15Z",
+                "lastModified": "2026-11-30T20:48:34Z",
                 "parent": "http://www.wikidata.org/entity/Q330839",
                 "parentLabel": "Şamaxı rayonu"
             }
@@ -22367,17 +22341,28 @@
         },
         {
             "type": "Feature",
-            "geometry": null,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    46.75090109,
+                    39.763442548
+                ]
+            },
             "properties": {
                 "addressLabel": "M.F.Axundov küçəsi, 31",
+                "azLink": "https://az.wikipedia.org/wiki/A%C4%9Fa_Q%C9%99hr%C9%99man_Mirsiyab_o%C4%9Flunun_karvansaras%C4%B1",
+                "commonsCategory": "Caravanserai of Agha Gahraman Mirsiyab",
+                "commonsLink": "https://commons.wikimedia.org/wiki/Category:Caravanserai_of_Agha_Gahraman_Mirsiyab",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/A%C4%9Fa%20Q%C9%99hr%C9%99man%20Mirsiyab%20o%C4%9Flunun%20karvansaras%C4%B1%20restavrasiya%20i%C5%9Fl%C9%99rind%C9%99n%20sonra.jpg",
                 "inventory": [
                     "353"
                 ],
-                "item": "http://www.wikidata.org/entity/Q140657660",
+                "item": "http://www.wikidata.org/entity/Q16256531",
+                "itemDescription": "Şuşada karvansara",
                 "itemLabel": "Ağa Qəhrəman Mirsiyab oğlunun karvansarayı",
-                "lastModified": "2026-10-20T23:09:51Z",
-                "parent": "http://www.wikidata.org/entity/Q388960",
-                "parentLabel": "Şuşa rayonu"
+                "lastModified": "2026-11-25T01:33:05Z",
+                "parent": "http://www.wikidata.org/entity/Q158903",
+                "parentLabel": "Şuşa"
             }
         },
         {
@@ -22520,7 +22505,13 @@
         },
         {
             "type": "Feature",
-            "geometry": null,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    46.751603225,
+                    39.760374152
+                ]
+            },
             "properties": {
                 "addressLabel": "N.Vəzirov küçəsi",
                 "azLink": "https://az.wikipedia.org/wiki/S%C9%99f%C9%99rov_qarda%C5%9Flar%C4%B1n%C4%B1n_karvansaras%C4%B1",
@@ -22530,7 +22521,7 @@
                 "item": "http://www.wikidata.org/entity/Q110108660",
                 "itemDescription": "building in Azerbaijan, Azerbaijan",
                 "itemLabel": "Səfərov qardaşlarının karvansarayı",
-                "lastModified": "2026-10-30T09:56:48Z",
+                "lastModified": "2026-11-25T01:31:51Z",
                 "parent": "http://www.wikidata.org/entity/Q158903",
                 "parentLabel": "Şuşa"
             }
@@ -23176,7 +23167,7 @@
                 "azLink": "https://az.wikipedia.org/wiki/%C4%B0smay%C4%B1l_xan_hamam%C4%B1",
                 "commonsCategory": "Eastern hamam",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Eastern_hamam",
-                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/T%C9%99briz%20mehmanxanas%C4%B1ndan%20g%C3%B6r%C3%BCn%C3%BC%C5%9F.jpg",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%C5%9E%C9%99rq%20hamam%C4%B1.jpg",
                 "inventory": [
                     "396"
                 ],
@@ -24360,7 +24351,7 @@
                 "itemAltLabel": "Bəhram Gur heykəli",
                 "itemDescription": "Bakıda heykəl",
                 "itemLabel": "Bəhram Gurun heykəli",
-                "lastModified": "2026-10-22T18:03:05Z",
+                "lastModified": "2026-11-25T19:31:00Z",
                 "parent": "http://www.wikidata.org/entity/Q2028793",
                 "parentLabel": "Səbail rayonu"
             }
@@ -24507,7 +24498,7 @@
                 "itemAltLabel": "Vahidin heykəli",
                 "itemDescription": "Bakı şəhərində abidə",
                 "itemLabel": "Əliağa Vahidin heykəli",
-                "lastModified": "2026-11-21T10:24:48Z",
+                "lastModified": "2026-11-25T15:49:37Z",
                 "parent": "http://www.wikidata.org/entity/Q2028793",
                 "parentLabel": "Səbail rayonu"
             }
@@ -32148,14 +32139,15 @@
             "geometry": null,
             "properties": {
                 "addressLabel": "Çovdar kəndi",
+                "azLink": "https://az.wikipedia.org/wiki/%C3%87ovdar_kurqanlar%C4%B1",
                 "inventory": [
                     "937"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140658574",
-                "itemLabel": "Kurqan",
-                "lastModified": "2026-07-25T23:01:23Z",
-                "parent": "http://www.wikidata.org/entity/Q372795",
-                "parentLabel": "Cəlilabad rayonu"
+                "itemLabel": "Çovdar kurqanları",
+                "lastModified": "2026-11-29T17:28:26Z",
+                "parent": "http://www.wikidata.org/entity/Q457494",
+                "parentLabel": "Daşkəsən rayonu"
             }
         },
         {
@@ -36689,15 +36681,22 @@
         },
         {
             "type": "Feature",
-            "geometry": null,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    46.044318494,
+                    40.108581896
+                ]
+            },
             "properties": {
                 "addressLabel": "Dəlidağ dağı",
+                "azLink": "https://az.wikipedia.org/wiki/D%C9%99lida%C4%9F_petroqlifl%C9%99ri",
                 "inventory": [
                     "1226"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140659063",
-                "itemLabel": "Qayaüstü təsvirlər",
-                "lastModified": "2026-07-26T00:07:26Z",
+                "itemLabel": "Dəlidağ petroqlifləri",
+                "lastModified": "2026-11-24T19:34:00Z",
                 "parent": "http://www.wikidata.org/entity/Q457513",
                 "parentLabel": "Kəlbəcər rayonu"
             }
@@ -36707,12 +36706,13 @@
             "geometry": null,
             "properties": {
                 "addressLabel": "İstisu qəsəbəsi",
+                "azLink": "https://az.wikipedia.org/wiki/%C4%B0stisu_ya%C5%9Fay%C4%B1%C5%9F_yeri",
                 "inventory": [
                     "1227"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140659064",
-                "itemLabel": "Yaşayış yeri",
-                "lastModified": "2026-07-26T01:52:28Z",
+                "itemLabel": "İstisu yaşayış yeri",
+                "lastModified": "2026-11-24T15:26:11Z",
                 "parent": "http://www.wikidata.org/entity/Q457513",
                 "parentLabel": "Kəlbəcər rayonu"
             }
@@ -54734,7 +54734,7 @@
                 "itemAltLabel": "Isa bek Gadjinski’s House, Isa bek Hajinski’s House",
                 "itemDescription": "Bakıda tarixi bina",
                 "itemLabel": "İsa bəy Hacınskinin evi",
-                "lastModified": "2026-10-20T23:11:35Z",
+                "lastModified": "2026-11-24T17:31:52Z",
                 "parent": "http://www.wikidata.org/entity/Q2028793",
                 "parentLabel": "Səbail rayonu"
             }
@@ -62968,12 +62968,13 @@
             "properties": {
                 "addressLabel": "Ə.Quliev küçəsi, 102",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Building_on_Alovsat_Guliyev_Street,_102",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Building%20on%20Alovsat%20Guliyev%20Street%2C%20102%20in%202026%2001.jpg",
                 "inventory": [
                     "3068"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661068",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-09-15T18:41:35Z",
+                "lastModified": "2026-11-30T06:52:30Z",
                 "parent": "http://www.wikidata.org/entity/Q4313899",
                 "parentLabel": "Nəsimi rayonu"
             }
@@ -62990,12 +62991,13 @@
             "properties": {
                 "addressLabel": "Ə.Quliev küçəsi, 104",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Building_on_Alovsat_Guliyev_Street,_104",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Building%20on%20Alovsat%20Guliyev%20Street%2C%20102%20%282026%29%2012.jpg",
                 "inventory": [
                     "3069"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661069",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-09-15T18:59:33Z",
+                "lastModified": "2026-11-30T06:52:03Z",
                 "parent": "http://www.wikidata.org/entity/Q4313899",
                 "parentLabel": "Nəsimi rayonu"
             }
@@ -63027,12 +63029,13 @@
             "properties": {
                 "addressLabel": "Ə.Quliev küçəsi, 107",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Building_on_Alovsat_Guliyev_Street,_107",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Building%20on%20Alovsat%20Guliyev%20Street%2C%20107%20%282026%29%2003.jpg",
                 "inventory": [
                     "3071"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661073",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-09-15T20:35:57Z",
+                "lastModified": "2026-11-30T06:51:50Z",
                 "parent": "http://www.wikidata.org/entity/Q4313899",
                 "parentLabel": "Nəsimi rayonu"
             }
@@ -63049,12 +63052,13 @@
             "properties": {
                 "addressLabel": "Ə.Quliev küçəsi, 109",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Building_on_Alovsat_Guliyev_Street,_109",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Building%20on%20Alovsat%20Guliyev%20Street%2C%20109%20%282026%29%2007.jpg",
                 "inventory": [
                     "3072"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661074",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-09-15T20:46:52Z",
+                "lastModified": "2026-11-30T06:51:35Z",
                 "parent": "http://www.wikidata.org/entity/Q4313899",
                 "parentLabel": "Nəsimi rayonu"
             }
@@ -63071,12 +63075,13 @@
             "properties": {
                 "addressLabel": "Ə.Quliev küçəsi, 111",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Building_on_Alovsat_Guliyev_Street,_111",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Building%20on%20Alovsat%20Guliyev%20Street%2C%20111%20%282026%29%2001.jpg",
                 "inventory": [
                     "3073"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661075",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-09-15T20:51:13Z",
+                "lastModified": "2026-11-30T06:49:39Z",
                 "parent": "http://www.wikidata.org/entity/Q4313899",
                 "parentLabel": "Nəsimi rayonu"
             }
@@ -63093,12 +63098,13 @@
             "properties": {
                 "addressLabel": "Ə.Quliev küçəsi, 119",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Building_on_Alovsat_Guliyev_Street,_119",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Building%20on%20Alovsat%20Guliyev%20Street%2C%20119%20%282026%29%2016.jpg",
                 "inventory": [
                     "3074"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661077",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-09-15T20:53:45Z",
+                "lastModified": "2026-11-30T06:51:14Z",
                 "parent": "http://www.wikidata.org/entity/Q4313899",
                 "parentLabel": "Nəsimi rayonu"
             }
@@ -64162,12 +64168,13 @@
             "properties": {
                 "addressLabel": "B.Səfəroğlu küçəsi, 132",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Building_on_Bashir_Safaroghlu,_132",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Building%20on%20Bashir%20Safaroghlu%2C%20132%20%282026%29%2003.jpg",
                 "inventory": [
                     "3150"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661142",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-09-15T16:19:09Z",
+                "lastModified": "2026-11-30T06:50:19Z",
                 "parent": "http://www.wikidata.org/entity/Q4313899",
                 "parentLabel": "Nəsimi rayonu"
             }
@@ -64184,12 +64191,13 @@
             "properties": {
                 "addressLabel": "B.Səfəroğlu küçəsi, 134",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Building_on_Bashir_Safaroghlu,_134",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Building%20on%20Bashir%20Safaroghlu%2C%20134%20%282026%29%2002.jpg",
                 "inventory": [
                     "3151"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661143",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-09-15T16:29:18Z",
+                "lastModified": "2026-11-30T06:50:32Z",
                 "parent": "http://www.wikidata.org/entity/Q4313899",
                 "parentLabel": "Nəsimi rayonu"
             }
@@ -64206,12 +64214,13 @@
             "properties": {
                 "addressLabel": "B.Səfəroğlu küçəsi, 136",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Building_on_Bashir_Safaroghlu,_136",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Building%20on%20Bashir%20Safaroghlu%2C%20136%20%282026%29%2017.jpg",
                 "inventory": [
                     "3152"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661144",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-09-15T16:53:18Z",
+                "lastModified": "2026-11-30T06:49:54Z",
                 "parent": "http://www.wikidata.org/entity/Q4313899",
                 "parentLabel": "Nəsimi rayonu"
             }
@@ -65318,7 +65327,7 @@
                 "azLink": "https://az.wikipedia.org/wiki/Ramana_m%C9%99scidi",
                 "commonsCategory": "Haji Gurban mosque",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Haji_Gurban_mosque",
-                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ramana%20QurbanMosque%20004%209189.jpg",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ramana%20QurbanMosque%20004%209174.jpg",
                 "inventory": [
                     "3214"
                 ],
@@ -65326,7 +65335,7 @@
                 "itemAltLabel": "Qurban məscidi",
                 "itemDescription": "1912–1914-cü illərdə tikilmiş tarix-memarlıq abidəsi, məscid.",
                 "itemLabel": "Ramana məscidi",
-                "lastModified": "2026-11-21T18:26:49Z",
+                "lastModified": "2026-11-29T10:27:08Z",
                 "parent": "http://www.wikidata.org/entity/Q2210210",
                 "parentLabel": "Sabunçu rayonu"
             }
@@ -67123,12 +67132,13 @@
             "properties": {
                 "addressLabel": "R.Rza küçəsi, 6",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Ya%C5%9Fay%C4%B1%C5%9F_evi,_3303",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ya%C5%9Fay%C4%B1%C5%9F%20evi%2C%203303.jpg",
                 "inventory": [
                     "3303"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661279",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-09-15T15:00:55Z",
+                "lastModified": "2026-11-30T06:56:21Z",
                 "parent": "http://www.wikidata.org/entity/Q2028793",
                 "parentLabel": "Səbail rayonu"
             }
@@ -67145,12 +67155,13 @@
             "properties": {
                 "addressLabel": "R.Rza küçəsi, 8",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Ya%C5%9Fay%C4%B1%C5%9F_evi,_3304",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ya%C5%9Fay%C4%B1%C5%9F%20evi%2C%203304.jpg",
                 "inventory": [
                     "3304"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661280",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-09-15T14:53:02Z",
+                "lastModified": "2026-11-30T06:55:35Z",
                 "parent": "http://www.wikidata.org/entity/Q2028793",
                 "parentLabel": "Səbail rayonu"
             }
@@ -67632,12 +67643,13 @@
             "properties": {
                 "addressLabel": "Y.Məmmədəliyev küçəsi, 6",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Ya%C5%9Fay%C4%B1%C5%9F_evi,_3336",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ya%C5%9Fay%C4%B1%C5%9F%20evi%2C%203336.jpg",
                 "inventory": [
                     "3336"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661309",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-09-15T14:38:43Z",
+                "lastModified": "2026-11-30T06:56:37Z",
                 "parent": "http://www.wikidata.org/entity/Q2028793",
                 "parentLabel": "Səbail rayonu"
             }
@@ -67654,12 +67666,13 @@
             "properties": {
                 "addressLabel": "Y.Məmmədəliyev küçəsi, 7",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Ya%C5%9Fay%C4%B1%C5%9F_evi,_3337",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ya%C5%9Fay%C4%B1%C5%9F%20evi%2C%203337.jpg",
                 "inventory": [
                     "3337"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661310",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-09-15T14:37:52Z",
+                "lastModified": "2026-11-30T06:56:50Z",
                 "parent": "http://www.wikidata.org/entity/Q2028793",
                 "parentLabel": "Səbail rayonu"
             }
@@ -67793,12 +67806,13 @@
             "properties": {
                 "addressLabel": "Y.Məmmədəliyev küçəsi, 15",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:%C4%B0nzibati_bina,_3345",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%C4%B0nzibati%20bina%2C%203345.jpg",
                 "inventory": [
                     "3345"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140665289",
                 "itemLabel": "İnzibati bina",
-                "lastModified": "2026-09-15T14:51:22Z",
+                "lastModified": "2026-11-30T06:55:54Z",
                 "parent": "http://www.wikidata.org/entity/Q2028793",
                 "parentLabel": "Səbail rayonu"
             }
@@ -67886,12 +67900,13 @@
             "properties": {
                 "addressLabel": "Y.Məmmədəliyev küçəsi, 22",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Ya%C5%9Fay%C4%B1%C5%9F_evi,_3351",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ya%C5%9Fay%C4%B1%C5%9F%20evi%2C%203351.jpg",
                 "inventory": [
                     "3351"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661323",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-09-15T14:49:11Z",
+                "lastModified": "2026-11-30T06:55:08Z",
                 "parent": "http://www.wikidata.org/entity/Q2028793",
                 "parentLabel": "Səbail rayonu"
             }
@@ -67908,12 +67923,13 @@
             "properties": {
                 "addressLabel": "Y.Məmmədəliyev küçəsi, 24",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Ya%C5%9Fay%C4%B1%C5%9F_evi,_3352",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ya%C5%9Fay%C4%B1%C5%9F%20evi%2C%203352.jpg",
                 "inventory": [
                     "3352"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661324",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-09-15T14:42:45Z",
+                "lastModified": "2026-11-30T06:55:20Z",
                 "parent": "http://www.wikidata.org/entity/Q2028793",
                 "parentLabel": "Səbail rayonu"
             }
@@ -69222,7 +69238,13 @@
         },
         {
             "type": "Feature",
-            "geometry": null,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    49.841720744,
+                    40.371438589
+                ]
+            },
             "properties": {
                 "addressLabel": "Ü.Hacıbəyov küçəsi, 3",
                 "inventory": [
@@ -69230,7 +69252,7 @@
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661408",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-07-26T01:07:28Z",
+                "lastModified": "2026-11-25T00:35:04Z",
                 "parent": "http://www.wikidata.org/entity/Q2028793",
                 "parentLabel": "Səbail rayonu"
             }
@@ -69384,15 +69406,24 @@
         },
         {
             "type": "Feature",
-            "geometry": null,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    49.849816751,
+                    40.374195458
+                ]
+            },
             "properties": {
                 "addressLabel": "Ü.Hacıbəyov küçəsi, 25",
+                "commonsCategory": "Building on Uzeyir Hajibeyov Street 25",
+                "commonsLink": "https://commons.wikimedia.org/wiki/Category:Building_on_Uzeyir_Hajibeyov_Street_25",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Building%20on%20Uzeyir%20Hajibeyov%20Street%2025.jpg",
                 "inventory": [
                     "3436"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661416",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-07-26T01:07:57Z",
+                "lastModified": "2026-11-24T19:19:17Z",
                 "parent": "http://www.wikidata.org/entity/Q2028793",
                 "parentLabel": "Səbail rayonu"
             }
@@ -69685,7 +69716,13 @@
         },
         {
             "type": "Feature",
-            "geometry": null,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    49.847849708,
+                    40.374228285
+                ]
+            },
             "properties": {
                 "addressLabel": "Xaqani küçəsi, 20",
                 "inventory": [
@@ -69693,7 +69730,7 @@
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661430",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-07-26T01:08:10Z",
+                "lastModified": "2026-11-25T00:43:58Z",
                 "parent": "http://www.wikidata.org/entity/Q2028793",
                 "parentLabel": "Səbail rayonu"
             }
@@ -70712,7 +70749,7 @@
                 "item": "http://www.wikidata.org/entity/Q124359066",
                 "itemDescription": "XIX əsrə aid tarix-memarlıq abidəsi. Azərbaycanın Bakı şəhərində yerləşir.",
                 "itemLabel": "Qasımbəy məscidi",
-                "lastModified": "2026-09-23T14:23:26Z",
+                "lastModified": "2026-12-02T08:25:11Z",
                 "parent": "http://www.wikidata.org/entity/Q4539151",
                 "parentLabel": "Yasamal rayonu"
             }
@@ -70950,7 +70987,13 @@
         },
         {
             "type": "Feature",
-            "geometry": null,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    49.83046987,
+                    40.373349347
+                ]
+            },
             "properties": {
                 "addressLabel": "Vidadi küçəsi, 58-60-62",
                 "inventory": [
@@ -70958,7 +71001,7 @@
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661490",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-07-26T01:10:02Z",
+                "lastModified": "2026-11-25T00:56:44Z",
                 "parent": "http://www.wikidata.org/entity/Q4539151",
                 "parentLabel": "Yasamal rayonu"
             }
@@ -71155,12 +71198,13 @@
             "properties": {
                 "addressLabel": "H.Hacıyev küçəsi, 63/65",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Ya%C5%9Fay%C4%B1%C5%9F_evi,_3542",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Building%20on%20Husu%20Hajiyev%2063-65.jpg",
                 "inventory": [
                     "3542"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661506",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-09-15T14:40:00Z",
+                "lastModified": "2026-11-30T06:49:06Z",
                 "parent": "http://www.wikidata.org/entity/Q4539151",
                 "parentLabel": "Yasamal rayonu"
             }
@@ -71599,7 +71643,7 @@
                 "item": "http://www.wikidata.org/entity/Q4135908",
                 "itemDescription": "church in Azerbaijan, Azerbaijan",
                 "itemLabel": "Mixail Arxangel kilsəsi",
-                "lastModified": "2026-11-23T10:05:41Z",
+                "lastModified": "2026-12-01T17:40:57Z",
                 "parent": "http://www.wikidata.org/entity/Q4539151",
                 "parentLabel": "Yasamal rayonu"
             }
@@ -72611,7 +72655,13 @@
         },
         {
             "type": "Feature",
-            "geometry": null,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    49.830479735,
+                    40.370932659
+                ]
+            },
             "properties": {
                 "addressLabel": "S.Tağızadə küçəsi, 62",
                 "inventory": [
@@ -72619,7 +72669,7 @@
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661596",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-07-26T01:19:56Z",
+                "lastModified": "2026-11-29T19:19:10Z",
                 "parent": "http://www.wikidata.org/entity/Q4539151",
                 "parentLabel": "Yasamal rayonu"
             }
@@ -72809,12 +72859,13 @@
             "properties": {
                 "addressLabel": "M.Muxtarov küçəsi, 26",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Building_on_Murtuza_Mukhtarov_Street,_26",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Building%20on%20Murtuza%20Mukhtarov%20Street%2C%2026%20in%202026%2C%20September%2003.jpg",
                 "inventory": [
                     "3694"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140661606",
                 "itemLabel": "Yaşayış evi",
-                "lastModified": "2026-09-21T18:28:05Z",
+                "lastModified": "2026-11-25T13:01:03Z",
                 "parent": "http://www.wikidata.org/entity/Q4539151",
                 "parentLabel": "Yasamal rayonu"
             }
@@ -77064,7 +77115,7 @@
                 "itemAltLabel": "Gəncədə Xalq Cümhuriyyəti binası, Xalq Cumhuriyyətinin Binası",
                 "itemDescription": "Gəncədə yerləşən tarixi bina.",
                 "itemLabel": "Xalq Cümhuriyyəti binası",
-                "lastModified": "2026-01-26T17:51:33Z",
+                "lastModified": "2026-11-29T19:15:05Z",
                 "parent": "http://www.wikidata.org/entity/Q131290",
                 "parentLabel": "Gəncə"
             }
@@ -80105,15 +80156,14 @@
             },
             "properties": {
                 "azLink": "https://az.wikipedia.org/wiki/Hac%C4%B1_Teymur_m%C9%99scidi",
-                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hac%C4%B1%20Teymur%20m%C9%99scidi.jpg",
                 "inventory": [
                     "4123"
                 ],
                 "item": "http://www.wikidata.org/entity/Q110105558",
-                "itemAltLabel": "Pensər kəndi Hacı Teymur Cümə məscidi",
+                "itemAltLabel": "Hacı Teymur Cümə məscidi",
                 "itemDescription": "Pensər kəndində məscid",
                 "itemLabel": "Hacı Teymur məscidi",
-                "lastModified": "2026-09-22T10:01:41Z",
+                "lastModified": "2026-12-02T06:10:07Z",
                 "parent": "http://www.wikidata.org/entity/Q269680",
                 "parentLabel": "Astara rayonu"
             }
@@ -82891,7 +82941,6 @@
                 "azLink": "https://az.wikipedia.org/wiki/%C6%8Fb%C3%BClf%C9%99zlil_%C6%8Fbbas_m%C9%99scidi",
                 "commonsCategory": "Abulfazlil Abbas Mosque",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Abulfazlil_Abbas_Mosque",
-                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Goychay%20mescidi.jpg",
                 "inventory": [
                     "4268"
                 ],
@@ -82899,7 +82948,7 @@
                 "itemAltLabel": "Göyçay şəhər Mərkəz məscidi",
                 "itemDescription": "Göyçay şəhərində yerləşən məscid",
                 "itemLabel": "Əbülfəzlil Əbbas məscidi",
-                "lastModified": "2026-02-09T10:58:09Z",
+                "lastModified": "2026-11-29T09:58:42Z",
                 "parent": "http://www.wikidata.org/entity/Q1822209",
                 "parentLabel": "Göyçay"
             }
@@ -83673,7 +83722,13 @@
         },
         {
             "type": "Feature",
-            "geometry": null,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    48.852177976,
+                    41.412079343
+                ]
+            },
             "properties": {
                 "addressLabel": "Çaqaçur çayının üzərində",
                 "inventory": [
@@ -83681,14 +83736,20 @@
                 ],
                 "item": "http://www.wikidata.org/entity/Q140662051",
                 "itemLabel": "Tağlı körpü",
-                "lastModified": "2026-07-25T22:40:52Z",
+                "lastModified": "2026-11-25T00:59:54Z",
                 "parent": "http://www.wikidata.org/entity/Q6398826",
                 "parentLabel": "Xaçmaz rayonu"
             }
         },
         {
             "type": "Feature",
-            "geometry": null,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    48.776367128,
+                    41.383729747
+                ]
+            },
             "properties": {
                 "addressLabel": "Qaraçayın üzərində",
                 "inventory": [
@@ -83696,7 +83757,7 @@
                 ],
                 "item": "http://www.wikidata.org/entity/Q140662052",
                 "itemLabel": "Tağlı körpü",
-                "lastModified": "2026-07-25T22:40:53Z",
+                "lastModified": "2026-11-25T01:15:53Z",
                 "parent": "http://www.wikidata.org/entity/Q6398826",
                 "parentLabel": "Xaçmaz rayonu"
             }
@@ -89289,7 +89350,7 @@
                 "item": "http://www.wikidata.org/entity/Q125523096",
                 "itemDescription": "historic site in Alpan, Quba",
                 "itemLabel": "Subaba türbəsi",
-                "lastModified": "2026-09-22T10:01:44Z",
+                "lastModified": "2026-11-29T10:56:59Z",
                 "parent": "http://www.wikidata.org/entity/Q457499",
                 "parentLabel": "Quba rayonu"
             }
@@ -90370,15 +90431,22 @@
         },
         {
             "type": "Feature",
-            "geometry": null,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    48.302731263,
+                    41.364223157
+                ]
+            },
             "properties": {
                 "addressLabel": "Xuray kəndi",
                 "inventory": [
                     "4685"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140665571",
-                "itemLabel": "Məscid",
-                "lastModified": "2026-09-06T01:37:21Z",
+                "itemDescription": "Qusarda məscid",
+                "itemLabel": "Xuray məscidi",
+                "lastModified": "2026-11-25T01:10:26Z",
                 "parent": "http://www.wikidata.org/entity/Q386506",
                 "parentLabel": "Qusar rayonu"
             }
@@ -90425,15 +90493,22 @@
         },
         {
             "type": "Feature",
-            "geometry": null,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    48.177690841,
+                    41.431955259
+                ]
+            },
             "properties": {
                 "addressLabel": "Böyük Muruq kəndi",
                 "inventory": [
                     "4688"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140665573",
-                "itemLabel": "Məscid",
-                "lastModified": "2026-09-06T01:37:23Z",
+                "itemDescription": "Qusarda məscid",
+                "itemLabel": "Böyük Muruq məscidi",
+                "lastModified": "2026-11-25T01:14:16Z",
                 "parent": "http://www.wikidata.org/entity/Q386506",
                 "parentLabel": "Qusar rayonu"
             }
@@ -90880,8 +90955,7 @@
                     "4712"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140665585",
-                "itemDescription": "Qubadlıda məscid",
-                "itemLabel": "Mirlər məscidi",
+                "itemLabel": "Məscid",
                 "lastModified": "2026-07-23T15:59:55Z",
                 "parent": "http://www.wikidata.org/entity/Q644048",
                 "parentLabel": "Qubadlı rayonu"
@@ -92568,15 +92642,23 @@
         },
         {
             "type": "Feature",
-            "geometry": null,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    48.856758477,
+                    38.74922885
+                ]
+            },
             "properties": {
                 "addressLabel": "Sütəmurdov kəndi",
                 "inventory": [
                     "4800"
                 ],
                 "item": "http://www.wikidata.org/entity/Q140662363",
-                "itemLabel": "Dəmiryol körpüsü",
-                "lastModified": "2026-07-25T22:41:23Z",
+                "itemAltLabel": "Sütəmurdov körpüsü",
+                "itemDescription": "Lənkəranda körpü",
+                "itemLabel": "Sütəmurdov dəmiryol körpüsü",
+                "lastModified": "2026-11-25T00:46:57Z",
                 "parent": "http://www.wikidata.org/entity/Q269986",
                 "parentLabel": "Lənkəran rayonu"
             }
@@ -94073,13 +94155,12 @@
                 "azLink": "https://az.wikipedia.org/wiki/Qas%C4%B1ml%C4%B1_k%C9%99nd_m%C9%99scidi_(Masall%C4%B1)",
                 "commonsCategory": "Qasımlı kənd məscidi (Masallı)",
                 "commonsLink": "https://commons.wikimedia.org/wiki/Category:Qas%C4%B1ml%C4%B1_k%C9%99nd_m%C9%99scidi_(Masall%C4%B1)",
-                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Masall%C4%B1%20rayonu%2C%20Qas%C4%B1ml%C4%B1%20k%C9%99nd%20m%C9%99scidi.jpg",
                 "inventory": [
                     "4894"
                 ],
                 "item": "http://www.wikidata.org/entity/Q31311531",
                 "itemLabel": "Qasımlı kənd məscidi",
-                "lastModified": "2026-10-20T23:17:46Z",
+                "lastModified": "2026-11-26T07:35:40Z",
                 "parent": "http://www.wikidata.org/entity/Q476695",
                 "parentLabel": "Masallı rayonu"
             }
@@ -95692,7 +95773,7 @@
                 "itemAltLabel": "Minarə, Səkkiz guşəli minarə",
                 "itemDescription": "Şəkinin tarixi mərkəzində yerləşən XIX əsrə aid məscidin minarəsi.",
                 "itemLabel": "Səkkiz üzlü minarə",
-                "lastModified": "2026-03-09T05:46:31Z",
+                "lastModified": "2026-11-24T12:35:59Z",
                 "parent": "http://www.wikidata.org/entity/Q234783",
                 "parentLabel": "Şəki"
             }
@@ -98126,8 +98207,8 @@
                 "item": "http://www.wikidata.org/entity/Q117813276",
                 "itemLabel": "Çuxur məhəllə bulağı",
                 "lastModified": "2026-09-22T11:21:44Z",
-                "parent": "http://www.wikidata.org/entity/Q388960",
-                "parentLabel": "Şuşa rayonu"
+                "parent": "http://www.wikidata.org/entity/Q158903",
+                "parentLabel": "Şuşa"
             }
         },
         {
@@ -98550,9 +98631,9 @@
                 "item": "http://www.wikidata.org/entity/Q15229840",
                 "itemDescription": "Şuşada məscid",
                 "itemLabel": "Culfalar məscidi",
-                "lastModified": "2026-11-02T19:15:50Z",
-                "parent": "http://www.wikidata.org/entity/Q388960",
-                "parentLabel": "Şuşa rayonu"
+                "lastModified": "2026-11-30T10:42:18Z",
+                "parent": "http://www.wikidata.org/entity/Q158903",
+                "parentLabel": "Şuşa"
             }
         },
         {
@@ -101993,8 +102074,8 @@
                 "itemDescription": "Naxçıvanda dəmiryol stansiyası",
                 "itemLabel": "Naxçıvan dəmiryol stansiyası",
                 "lastModified": "2026-10-03T16:19:29Z",
-                "parent": "http://www.wikidata.org/entity/Q230104",
-                "parentLabel": "Naxçıvan"
+                "parent": "http://www.wikidata.org/entity/Q131083",
+                "parentLabel": "Naxçıvan Muxtar Respublikası"
             }
         },
         {
@@ -102079,7 +102160,7 @@
                 "itemAltLabel": "Nuh türbəsi, Nuhun qəbri",
                 "itemDescription": "Nuh peyğəmbərin Naxçıvandakı türbəsi",
                 "itemLabel": "Nuh Peyğəmbər türbəsi",
-                "lastModified": "2026-09-08T00:41:40Z",
+                "lastModified": "2026-11-29T05:47:19Z",
                 "parent": "http://www.wikidata.org/entity/Q230104",
                 "parentLabel": "Naxçıvan"
             }
@@ -106663,8 +106744,8 @@
             },
             "properties": {
                 "azLink": "https://az.wikipedia.org/wiki/C%C9%99lil_M%C9%99mm%C9%99dquluzad%C9%99nin_ev-muzeyi_(Bak%C4%B1)",
-                "commonsCategory": "House-museum of Jalil Mammadguluzadeh",
-                "commonsLink": "https://commons.wikimedia.org/wiki/Category:House-museum_of_Jalil_Mammadguluzadeh",
+                "commonsCategory": "House-museum of Jalil Mammadguluzade (Baku)",
+                "commonsLink": "https://commons.wikimedia.org/wiki/Category:House-museum_of_Jalil_Mammadguluzade_(Baku)",
                 "image": "http://commons.wikimedia.org/wiki/Special:FilePath/C%C9%99lil%20M%C9%99mm%C9%99dquluzad%C9%99nin%20Ev%20Muzeyi%20-%202.jpg",
                 "inventory": [
                     "5591"
@@ -106673,7 +106754,7 @@
                 "itemAltLabel": "Cəlil Məmmədquluzadənin ev-muzeyi",
                 "itemDescription": "Bakıda muzey",
                 "itemLabel": "Cəlil Məmmədquluzadənin ev-muzeyi",
-                "lastModified": "2026-10-22T18:03:19Z",
+                "lastModified": "2026-11-29T09:19:03Z",
                 "parent": "http://www.wikidata.org/entity/Q4539151",
                 "parentLabel": "Yasamal rayonu"
             }

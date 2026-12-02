@@ -712,5 +712,19 @@
     "total": 1463,
     "withImage": 814,
     "withoutImage": 649
+  },
+  {
+    "date": "2026-11-30",
+    "timestamp": 1796056537162,
+    "total": 1476,
+    "withImage": 832,
+    "withoutImage": 644
+  },
+  {
+    "date": "2026-12-02",
+    "timestamp": 1796234618148,
+    "total": 1476,
+    "withImage": 831,
+    "withoutImage": 645
   }
 ]
