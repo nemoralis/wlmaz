@@ -147,7 +147,7 @@ const startServer = async () => {
    //    operations on every hashed JS/CSS/image request.
    // ---------------------------------------------------------------------------
    if (config.isProduction) {
-      const distPath = path.resolve(__dirname, "../dist");
+      const distPath = path.resolve(__dirname, "..");
       logger.info("Serving static files from:", distPath);
 
       // Static files (hashed assets, images, monuments.pbf, etc.)
